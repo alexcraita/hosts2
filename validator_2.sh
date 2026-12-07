@@ -26,3 +26,5 @@ do
         echo "Bogus IP for $domeniu in /etc/hosts!"
     fi
 done
+
+echo "Alex"
